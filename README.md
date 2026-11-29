@@ -14,7 +14,7 @@
 [![Docker Pulls](https://img.shields.io/docker/pulls/muhammadhassan34/hooklex-server?style=for-the-badge&logo=docker&logoColor=white&color=7E22CE)](https://hub.docker.com/r/muhammadhassan34/hooklex-server)
 [![GitHub Stars](https://img.shields.io/github/stars/core-engine-labs/hooklex?style=for-the-badge&logo=github&color=7E22CE)](https://github.com/core-engine-labs/hooklex/stargazers)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Node.js-7E22CE?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![X (Twitter)](https://img.shields.io/badge/X-@Coreenginewdux-7E22CE?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Coreenginewdux)
+
 
 [![Server Image Size](https://img.shields.io/docker/image-size/muhammadhassan34/hooklex-server/latest?label=server%20image&logo=docker&logoColor=white&color=555)](https://hub.docker.com/r/muhammadhassan34/hooklex-server)
 [![Client Image Size](https://img.shields.io/docker/image-size/muhammadhassan34/hooklex-client/latest?label=client%20image&logo=docker&logoColor=white&color=555)](https://hub.docker.com/r/muhammadhassan34/hooklex-client)
@@ -303,6 +303,6 @@ Hooklex is licensed under the [GNU Affero General Public License v3.0](LICENSE) 
 
 **If Hooklex saves you time, consider giving it a ⭐ on GitHub.**
 
-Made with 💜 by [Core Engine Labs](https://github.com/core-engine-labs) · [Follow on X](https://x.com/Coreenginewdux)
+Made with 💜 by [Core Engine Labs](https://github.com/core-engine-labs) 
 
 </div>
