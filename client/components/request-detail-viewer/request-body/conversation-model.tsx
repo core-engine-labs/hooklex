@@ -3,8 +3,11 @@ import {
   DialogContent,
   DialogHeader,
   DialogTitle,
+  DialogFooter,
 } from "@/components/ui/dialog";
 import { JsonCodeEditor } from "../../json-code-editor";
+import { Button } from "@/components/ui/button";
+import { toast } from "sonner";
 
 export interface ConversionModalProps {
   open: boolean;
@@ -35,6 +38,15 @@ export function ConversionModal({
             language={isTsConvert ? "typescript" : "json"}
           />
         </div>
+        <Button
+          onClick={() => {
+            navigator.clipboard.writeText(result);
+            toast
+            .success("Copied to clipboard");
+          }}
+        >
+          Copy
+        </Button>
       </DialogContent>
     </Dialog>
   );
