@@ -17,7 +17,7 @@
 **A local-first webhook testing platform.** Get a unique URL that accepts any HTTP request, then inspect headers, query params, body, and metadata in a code-grade UI.
 Everything runs on your machine: you own the data and the retention policy, with no third-party SaaS in the loop.
 
-[**Demo**](#-demo) · [**Quick Start**](#-quick-start-30-seconds) · [**Why Hooklex?**](#-why-hooklex) · [**Features**](#-key-features) · [**Config**](#️-configuration--environment-variables) · [**Open Source vs Cloud**](#-open-source-vs-cloud) · [**Contributing**](#-contributing)
+[**Live Demo**](https://core-engine-labs.github.io/hooklex) · [**Quick Start**](#-quick-start-30-seconds) · [**Why Hooklex?**](#-why-hooklex) · [**Features**](#-key-features) · [**Config**](#️-configuration--environment-variables) · [**Open Source vs Cloud**](#-open-source-vs-cloud) · [**Contributing**](#-contributing)
 
 </div>
 
@@ -25,19 +25,11 @@ Everything runs on your machine: you own the data and the retention policy, with
 
 ## 🎬 Demo
 
-<!--
-  TODO: Replace the path below with your demo video.
-  If you upload the .mp4 directly through GitHub's editor (drag & drop into a README/issue/PR comment),
-  GitHub gives you a URL like https://github.com/user-attachments/assets/<id>.
-  Paste that URL on its own line (no tags, no markdown) and GitHub will render an inline player.
-  Delete the <video> block and fallback link in that case.
--->
-
 <div align="center">
 
-<video src="assets/demo.mp4" controls muted playsinline width="100%"></video>
+[![Hooklex interface preview](assets/preview.PNG)](https://core-engine-labs.github.io/hooklex)
 
-<sub>Video not loading? <a href="assets/demo.mp4">Watch the demo (assets/demo.mp4)</a> · or use <code>&lt;VIDEO_URL&gt;</code></sub>
+**[▶ Try the interactive demo in your browser](https://core-engine-labs.github.io/hooklex)**: no install, no server.
 
 </div>
 
@@ -386,6 +378,6 @@ Hooklex is licensed under the [GNU Affero General Public License v3.0](LICENSE) 
 
 **If Hooklex saves you time, consider giving it a ⭐ on GitHub.**
 
-Made with 💜 by [Core Engine Labs](https://github.com/core-engine-labs) · [Follow on X](https://x.com/Coreenginewdux)
+Made with 💜 by [Core Engine Labs](https://github.com/core-engine-labs)
 
 </div>
