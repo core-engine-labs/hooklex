@@ -37,7 +37,7 @@ Everything runs on your machine: you own the data and the retention policy, with
 
 <video src="assets/demo.mp4" controls muted playsinline width="100%"></video>
 
-<sub>Video not loading? <a href="assets/demo.gif">Watch the demo (assets/demo.mp4)</a> · or use <code>&lt;VIDEO_URL&gt;</code></sub>
+<sub>Video not loading? <a href="assets/demo.mp4">Watch the demo (assets/demo.mp4)</a> · or use <code>&lt;VIDEO_URL&gt;</code></sub>
 
 </div>
 
@@ -386,6 +386,6 @@ Hooklex is licensed under the [GNU Affero General Public License v3.0](LICENSE) 
 
 **If Hooklex saves you time, consider giving it a ⭐ on GitHub.**
 
-Made with 💜 by [Core Engine Labs](https://github.com/core-engine-labs)
+Made with 💜 by [Core Engine Labs](https://github.com/core-engine-labs) · [Follow on X](https://x.com/Coreenginewdux)
 
 </div>
