@@ -55,7 +55,7 @@ export function CollectionItem({
     }
   };
 
-  const tokenSnippet = `${process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000"}/wh/${collection.token}`;
+  const tokenSnippet = `${process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000"}/wh/${collection.token}/path`;
 
   const handleDeleteCollection = async (e: React.MouseEvent) => {
     e.stopPropagation();
