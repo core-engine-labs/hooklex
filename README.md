@@ -37,7 +37,7 @@ Everything runs on your machine: you own the data and the retention policy, with
 
 <video src="assets/demo.mp4" controls muted playsinline width="100%"></video>
 
-<sub>Video not loading? <a href="assets/demo.mp4">Watch the demo (assets/demo.mp4)</a> · or use <code>&lt;VIDEO_URL&gt;</code></sub>
+<sub>Video not loading? <a href="assets/demo.gif">Watch the demo (assets/demo.mp4)</a> · or use <code>&lt;VIDEO_URL&gt;</code></sub>
 
 </div>
 
