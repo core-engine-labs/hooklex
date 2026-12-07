@@ -45,7 +45,7 @@ Everything runs on your machine: you own the data and the retention policy, with
 curl -sO https://raw.githubusercontent.com/core-engine-labs/hooklex/main/docker-compose.yml && docker compose up -d
 ```
 
-**2. Open http://localhost:3000** and create your first collection. Copy its endpoint URL.
+**2. Open http://localhost:3000/dashboard** and create your first collection. Copy its endpoint URL.
 
 **3. Send a test webhook** (replace `<YOUR_ENDPOINT_URL>` with the URL from the UI):
 
